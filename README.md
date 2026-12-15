@@ -6,6 +6,7 @@
 
 <p align="center">
   <a href="https://msibragimov.github.io"><img src="https://img.shields.io/badge/▶_Website_&_Playable_Demos-msibragimov.github.io-793457?style=for-the-badge" alt="Website" /></a>
+  <a href="https://www.linkedin.com/in/msibragimov"><img src="https://img.shields.io/badge/LinkedIn-msibragimov-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://t.me/tsukimichi_msi"><img src="https://img.shields.io/badge/Telegram-@tsukimichi__msi-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
   <a href="mailto:msibragimov1@gmail.com"><img src="https://img.shields.io/badge/Email-msibragimov1@gmail.com-4D6172?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
@@ -66,4 +67,4 @@ I enjoy sitting at the intersection of **gameplay systems, technical art pipelin
 
 - **Languages:** Uzbek *(Native)* · Russian *(C2)* · English *(B2)* · Japanese / 日本語 *(B1)*
 - **Website & Playable Demos:** [msibragimov.github.io](https://msibragimov.github.io) *(EN / RU / 日本語)*
-- **Contact:** [msibragimov1@gmail.com](mailto:msibragimov1@gmail.com) · Telegram [@tsukimichi_msi](https://t.me/tsukimichi_msi)
+- **Contact:** [msibragimov1@gmail.com](mailto:msibragimov1@gmail.com) · [LinkedIn](https://www.linkedin.com/in/msibragimov) · Telegram [@tsukimichi_msi](https://t.me/tsukimichi_msi)
